@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Notices</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body data-page="notices">
+  <div class="admin-header">
+    <h1>Manage Notices</h1>
+    <nav class="admin-nav">
+      <a href="./dashboard.html">Dashboard</a>
+      <a href="./manage-notices.html">Notices</a>
+      <a href="./manage-results.html">Results</a>
+      <a href="./manage-faculty.html">Faculty</a>
+      <a href="./manage-events.html">Events</a>
+      <a href="./manage-gallery.html">Gallery</a>
+      <a href="#" class="logout" onclick="admin.logout(); return false;">Logout</a>
+    </nav>
+  </div>
+
+  <div class="page">
+    <div class="page-header">
+      <h2>Create New Notice</h2>
+      <p class="muted">Fill in the details below to post a new notice</p>
+    </div>
+
+    <form id="noticeForm">
+      <div class="form-grid">
+        <label>
+          Title <span class="muted">(required)</span>
+          <input name="title" required placeholder="Enter notice title" />
+        </label>
+        <label>
+          Category <span class="muted">(required)</span>
+          <select name="category" required>
+            <option value="">Select category</option>
+            <option value="general">General</option>
+            <option value="exam">Exam</option>
+            <option value="holiday">Holiday</option>
+            <option value="admission">Admission</option>
+          </select>
+        </label>
+        <label>
+          Date <span class="muted">(required)</span>
+          <input type="date" name="date" required />
+        </label>
+        <label style="grid-column: 1 / -1;">
+          Content <span class="muted">(required)</span>
+          <textarea name="content" required placeholder="Enter notice content here..." style="min-height: 200px;"></textarea>
+        </label>
+        <label style="grid-column: 1 / -1;">
+          PDF File <span class="muted">(optional)</span>
+          <input type="file" name="pdf" accept="application/pdf" />
+          <span class="muted" style="font-size: 0.875rem; margin-top: 0.25rem;">Only PDF files are allowed. Max size: 5MB</span>
+        </label>
+      </div>
+      <div style="margin-top: 1.5rem;">
+        <button type="submit" class="btn btn-primary">Create Notice</button>
+      </div>
+    </form>
+
+    <div class="page-header" style="margin-top: 3rem;">
+      <h2>All Notices</h2>
+      <p class="muted">Manage existing notices</p>
+    </div>
+
+    <div id="noticesList" class="table-container">
+      <div class="loading">Loading notices...</div>
+    </div>
+  </div>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Results</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body>
+  <main class="page">
+    <h1>Manage Results</h1>
+    <form id="resultForm">
+      <label>Title <input name="title" required /></label>
+      <label>Exam Type
+        <select name="examType" required>
+          <option value="SEE">SEE</option>
+          <option value="+2">+2</option>
+          <option value="Internal">Internal</option>
+        </select>
+      </label>
+      <label>Year <input name="year" required /></label>
+      <label>Program <input name="program" required /></label>
+      <label>PDF (optional) <input type="file" name="pdf" accept="application/pdf" /></label>
+      <button type="submit">Create Result</button>
+    </form>
+    <div id="resultsList" class="grid" style="margin-top:1rem;"></div>
+  </main>
+  <script src="./js/admin.js"></script>
+</body>
+</html>
+

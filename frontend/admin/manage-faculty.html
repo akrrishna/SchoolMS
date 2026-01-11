@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Faculty</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body data-page="faculty">
+  <div class="admin-header">
+    <h1>Manage Faculty</h1>
+    <nav class="admin-nav">
+      <a href="./dashboard.html">Dashboard</a>
+      <a href="./manage-notices.html">Notices</a>
+      <a href="./manage-results.html">Results</a>
+      <a href="./manage-faculty.html">Faculty</a>
+      <a href="./manage-events.html">Events</a>
+      <a href="./manage-gallery.html">Gallery</a>
+      <a href="#" class="logout" onclick="admin.logout(); return false;">Logout</a>
+    </nav>
+  </div>
+
+  <div class="page">
+    <div class="page-header">
+      <h2>Add New Faculty Member</h2>
+      <p class="muted">Fill in the details below to add a new faculty member</p>
+    </div>
+
+    <form id="facultyForm">
+      <div class="form-grid">
+        <label>
+          Name <span class="muted">(required)</span>
+          <input name="name" required placeholder="Enter full name" />
+        </label>
+        <label>
+          Designation <span class="muted">(required)</span>
+          <input name="designation" required placeholder="e.g., Principal, Teacher" />
+        </label>
+        <label>
+          Department <span class="muted">(required)</span>
+          <input name="department" required placeholder="e.g., Administration, Computer" />
+        </label>
+        <label>
+          Qualification <span class="muted">(optional)</span>
+          <input name="qualification" placeholder="e.g., M.Ed, Ph.D." />
+        </label>
+        <label>
+          Experience <span class="muted">(optional)</span>
+          <input name="experience" placeholder="e.g., 15 years" />
+        </label>
+        <label>
+          Email <span class="muted">(optional)</span>
+          <input type="email" name="email" placeholder="faculty@school.edu" />
+        </label>
+        <label>
+          Phone <span class="muted">(optional)</span>
+          <input type="tel" name="phone" placeholder="+977-1-1234567" />
+        </label>
+        <label>
+          Join Date <span class="muted">(optional)</span>
+          <input type="date" name="joinDate" />
+        </label>
+        <label style="grid-column: 1 / -1;">
+          Subjects <span class="muted">(optional, comma-separated)</span>
+          <input name="subjects" placeholder="e.g., Mathematics, Physics" />
+          <span class="muted" style="font-size: 0.875rem; margin-top: 0.25rem;">Enter subjects separated by commas</span>
+        </label>
+        <label style="grid-column: 1 / -1;">
+          Photo <span class="muted">(optional)</span>
+          <input type="file" name="photo" accept="image/*" />
+          <span class="muted" style="font-size: 0.875rem; margin-top: 0.25rem;">Only JPG, PNG files are allowed. Max size: 5MB</span>
+        </label>
+      </div>
+      <div style="margin-top: 1.5rem;">
+        <button type="submit" class="btn btn-primary">Add Faculty Member</button>
+      </div>
+    </form>
+
+    <div class="page-header" style="margin-top: 3rem;">
+      <h2>All Faculty Members</h2>
+      <p class="muted">Manage existing faculty members</p>
+    </div>
+
+    <div id="facultyList" class="table-container">
+      <div class="loading">Loading faculty...</div>
+    </div>
+  </div>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>

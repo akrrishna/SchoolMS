@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Events</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body data-page="events">
+  <div class="admin-header">
+    <h1>Manage Events</h1>
+    <nav class="admin-nav">
+      <a href="./dashboard.html">Dashboard</a>
+      <a href="./manage-notices.html">Notices</a>
+      <a href="./manage-results.html">Results</a>
+      <a href="./manage-faculty.html">Faculty</a>
+      <a href="./manage-events.html">Events</a>
+      <a href="./manage-gallery.html">Gallery</a>
+      <a href="#" class="logout" onclick="admin.logout(); return false;">Logout</a>
+    </nav>
+  </div>
+
+  <div class="page">
+    <div class="page-header">
+      <h2>Create New Event</h2>
+      <p class="muted">Fill in the details below to create a new event</p>
+    </div>
+
+    <form id="eventForm">
+      <div class="form-grid">
+        <label>
+          Title <span class="muted">(required)</span>
+          <input name="title" required placeholder="Enter event title" />
+        </label>
+        <label>
+          Event Type <span class="muted">(required)</span>
+          <select name="eventType" required>
+            <option value="">Select type</option>
+            <option value="sports">Sports</option>
+            <option value="cultural">Cultural</option>
+            <option value="academic">Academic</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+        <label>
+          Event Date <span class="muted">(required)</span>
+          <input type="date" name="eventDate" required />
+        </label>
+        <label>
+          Venue <span class="muted">(optional)</span>
+          <input name="venue" placeholder="Enter venue location" />
+        </label>
+        <label style="grid-column: 1 / -1;">
+          Description <span class="muted">(optional)</span>
+          <textarea name="description" placeholder="Enter event description..." style="min-height: 120px;"></textarea>
+        </label>
+        <label style="grid-column: 1 / -1;">
+          Images <span class="muted">(optional)</span>
+          <input type="file" name="images" multiple accept="image/*" />
+          <span class="muted" style="font-size: 0.875rem; margin-top: 0.25rem;">You can select multiple images. Only JPG, PNG files are allowed. Max size: 5MB per image</span>
+        </label>
+      </div>
+      <div style="margin-top: 1.5rem;">
+        <button type="submit" class="btn btn-primary">Create Event</button>
+      </div>
+    </form>
+
+    <div class="page-header" style="margin-top: 3rem;">
+      <h2>All Events</h2>
+      <p class="muted">Manage existing events</p>
+    </div>
+
+    <div id="eventsList" class="table-container">
+      <div class="loading">Loading events...</div>
+    </div>
+  </div>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>

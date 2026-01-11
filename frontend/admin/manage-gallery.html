@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Gallery</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body data-page="gallery">
+  <div class="admin-header">
+    <h1>Manage Gallery</h1>
+    <nav class="admin-nav">
+      <a href="./dashboard.html">Dashboard</a>
+      <a href="./manage-notices.html">Notices</a>
+      <a href="./manage-results.html">Results</a>
+      <a href="./manage-faculty.html">Faculty</a>
+      <a href="./manage-events.html">Events</a>
+      <a href="./manage-gallery.html">Gallery</a>
+      <a href="#" class="logout" onclick="admin.logout(); return false;">Logout</a>
+    </nav>
+  </div>
+
+  <div class="page">
+    <div class="page-header">
+      <h2>Create New Gallery Entry</h2>
+      <p class="muted">Fill in the details below to create a new gallery entry</p>
+    </div>
+
+    <form id="galleryForm">
+      <div class="form-grid">
+        <label>
+          Title <span class="muted">(required)</span>
+          <input name="title" required placeholder="Enter gallery title" />
+        </label>
+        <label>
+          Category <span class="muted">(required)</span>
+          <select name="category" required>
+            <option value="">Select category</option>
+            <option value="events">Events</option>
+            <option value="infrastructure">Infrastructure</option>
+            <option value="sports">Sports</option>
+            <option value="cultural">Cultural</option>
+          </select>
+        </label>
+        <label>
+          Event Date <span class="muted">(optional)</span>
+          <input type="date" name="eventDate" />
+        </label>
+        <label style="grid-column: 1 / -1;">
+          Images <span class="muted">(optional)</span>
+          <input type="file" name="images" multiple accept="image/*" />
+          <span class="muted" style="font-size: 0.875rem; margin-top: 0.25rem;">You can select multiple images. Only JPG, PNG files are allowed. Max size: 5MB per image</span>
+        </label>
+      </div>
+      <div style="margin-top: 1.5rem;">
+        <button type="submit" class="btn btn-primary">Create Gallery Entry</button>
+      </div>
+    </form>
+
+    <div class="page-header" style="margin-top: 3rem;">
+      <h2>All Gallery Entries</h2>
+      <p class="muted">Manage existing gallery entries</p>
+    </div>
+
+    <div id="galleryList" class="table-container">
+      <div class="loading">Loading gallery...</div>
+    </div>
+  </div>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>

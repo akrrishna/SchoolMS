@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="View examination results and academic achievements" />
+  <title>Results - Ratna Rajya S.S</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <div class="hero">
+    <div class="hero-content">
+      <h2>Examination Results</h2>
+      <p>View our students' outstanding academic achievements</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div id="results" class="card-grid">
+        <div class="loading">Loading results...</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="./js/components.js"></script>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

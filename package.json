@@ -1,0 +1,43 @@
+{
+  "name": "schools-website",
+  "version": "1.0.0",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "seed": "node backend/scripts/seedDemo.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "school",
+    "website",
+    "cms",
+    "education",
+    "nodejs",
+    "express",
+    "mongodb",
+    "admin-panel",
+    "notices",
+    "results",
+    "faculty-management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A modern full-stack school website management system with admin panel for managing notices, results, faculty, events, and gallery",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.0.1",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "validator": "^13.15.23"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

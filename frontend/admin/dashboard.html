@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body data-page="dashboard">
+  <div class="admin-header">
+    <h1>Admin Dashboard</h1>
+    <nav class="admin-nav">
+      <a href="./dashboard.html">Dashboard</a>
+      <a href="./manage-notices.html">Notices</a>
+      <a href="./manage-results.html">Results</a>
+      <a href="./manage-faculty.html">Faculty</a>
+      <a href="./manage-events.html">Events</a>
+      <a href="./manage-gallery.html">Gallery</a>
+      <a href="#" class="logout" onclick="admin.logout(); return false;">Logout</a>
+    </nav>
+  </div>
+
+  <div class="page">
+    <div class="page-header">
+      <h2>Welcome Back!</h2>
+      <p class="muted">Overview of your school's content and activities</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>Total Notices</h3>
+        <div class="value" id="noticesCount">0</div>
+        <div class="change">Active notices</div>
+      </div>
+      <div class="stat-card">
+        <h3>Results Published</h3>
+        <div class="value" id="resultsCount">0</div>
+        <div class="change">All time</div>
+      </div>
+      <div class="stat-card">
+        <h3>Faculty Members</h3>
+        <div class="value" id="facultyCount">0</div>
+        <div class="change">Active staff</div>
+      </div>
+      <div class="stat-card">
+        <h3>Events</h3>
+        <div class="value" id="eventsCount">0</div>
+        <div class="change">Total events</div>
+      </div>
+    </div>
+
+    <section style="margin-top: 3rem;">
+      <h2 style="margin-bottom: 1.5rem;">Quick Actions</h2>
+      <div class="grid">
+        <a href="./manage-notices.html" class="card" style="text-decoration: none; display: block;">
+          <h3>📢 Manage Notices</h3>
+          <p class="muted">Create, edit, or delete school notices</p>
+        </a>
+        <a href="./manage-results.html" class="card" style="text-decoration: none; display: block;">
+          <h3>🎓 Manage Results</h3>
+          <p class="muted">Post and update examination results</p>
+        </a>
+        <a href="./manage-faculty.html" class="card" style="text-decoration: none; display: block;">
+          <h3>👨‍🏫 Manage Faculty</h3>
+          <p class="muted">Add or update faculty information</p>
+        </a>
+        <a href="./manage-events.html" class="card" style="text-decoration: none; display: block;">
+          <h3>📅 Manage Events</h3>
+          <p class="muted">Create and manage school events</p>
+        </a>
+        <a href="./manage-gallery.html" class="card" style="text-decoration: none; display: block;">
+          <h3>📸 Manage Gallery</h3>
+          <p class="muted">Upload and organize gallery images</p>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>

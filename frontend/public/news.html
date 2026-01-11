@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Latest news, notices, and events from Ratna Rajya S.S" />
+  <title>News & Announcements - Ratna Rajya S.S</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <div class="hero">
+    <div class="hero-content">
+      <h2>News & Announcements</h2>
+      <p>Stay updated with the latest notices, announcements, and upcoming events</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;">
+        <button id="filterAll" class="btn btn-filter active" data-filter="all">All</button>
+        <button id="filterNotices" class="btn btn-filter" data-filter="notice">Notices</button>
+        <button id="filterEvents" class="btn btn-filter" data-filter="event">Events</button>
+      </div>
+      
+      <div id="newsContainer" style="display: grid; gap: 1.5rem;">
+        <div class="loading">Loading news...</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="./js/components.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/news.js"></script>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
